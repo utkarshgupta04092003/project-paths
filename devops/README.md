@@ -20,9 +20,22 @@ Know how to use a terminal and write a small web server in any language. Install
 | [08. Zero-Downtime Deploy](08-zero-downtime-deploy/) | Health checks, traffic switching and rollback | 15–22 hours |
 | [09. Load Test and Scaling Lab](09-load-test-and-scaling-lab/) | Capacity, load balancing and bottlenecks | 18–26 hours |
 | [10. Failure Recovery Drill](10-failure-recovery-drill/) | Monitoring, fault testing and runbooks | 25–40 hours |
+| [11. Multi-Service Local Stack](11-multi-service-local-stack/) | service wiring and readiness | 6–9 hours |
+| [12. Image Size Budget](12-image-size-budget/) | multi-stage image builds | 7–10 hours |
+| [13. CI Matrix and Cache Lab](13-ci-matrix-and-cache-lab/) | build matrix and cache invalidation | 8–11 hours |
+| [14. Release Artifact Manifest](14-release-artifact-manifest/) | artifact promotion and version identity | 9–13 hours |
+| [15. Resource Cost Report](15-resource-cost-report/) | usage attribution and cost allocation | 9–13 hours |
+| [16. Service Error Budget](16-service-error-budget/) | SLO measurement and release holds | 11–15 hours |
+| [17. Local Orchestrator Rollout Lab](17-local-orchestrator-rollout-lab/) | orchestrator probes and limits | 12–17 hours |
+| [18. Canary Release Decision](18-canary-release-decision/) | weighted routing and rollback gates | 12–16 hours |
+| [19. Preview Per Change](19-preview-per-change/) | ephemeral environments and cleanup | 12–17 hours |
+| [20. Expand and Contract Migration](20-expand-and-contract-migration/) | compatible database deployments | 14–19 hours |
+| [21. Restore Point Shipping Drill](21-restore-point-shipping-drill/) | recovery point objective and archive replay | 15–21 hours |
 
 ## Suggested order
 
 Start with 01 and follow the numbers, as later projects use earlier ideas. If you are short of time, do 01, 03 and 06: package an app, test it automatically and prove its data can return.
+
+Projects 11 onward cover additional skills. Pick them by the guide's prerequisites and time estimate.
 
 [See all categories](../README.md)
