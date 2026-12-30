@@ -1,33 +1,43 @@
 # 16. Account Recovery Workflow
 
-Build a local test workflow for resetting a fictional account password through a fake mail sink.
+Build "forgot my password" for a small app, using a fake mailbox. It helps people get back into an account without letting strangers in.
 
 **Time:** about 10–14 hours
 
-Before you start, you should know sessions and time-controlled tests.
+Before you start, you should know server routes, sign-in sessions, password hashing and time-controlled tests.
+
+Run it on your own computer. No real mail is sent. Use vetted libraries for password hashing, hashes and secure random values; never invent your own.
 
 ## What to build
 
-- Use a library or framework for recovery tokens and password storage.
-- Return the same generic response for known and unknown addresses.
-- Expire links after 15 minutes.
-- Consume each link once and revoke existing sessions on success.
+- `POST /login` takes `address` and `password`: `200` with a new session, or `401`. `GET /me` returns `200` or `401`.
+- `POST /recover` takes `address` and always returns `202` with the same body. For a known account, write a mail containing a random token (a hard-to-guess secret, at least 128 bits) to a fake mail sink: a local file or list.
+- Store only a hash (one-way fingerprint) of each token.
+- `POST /reset` takes `token` and `password`: `200` on success, otherwise the same `400` reply. Passwords are 8–64 characters; an invalid one does not use up the token.
+- A token expires when 15 minutes old, works once, and stops working when a newer mail is sent for that account.
+- Send at most three recovery mails per account in any 60 minutes (age below 60). A suppressed request cancels nothing.
+- Success ends all that account's sessions.
+- Accounts, tokens and mail history survive restart.
+- In test mode, `POST /test/clock` with `minute` sets the time and returns `204`.
 
-## Sample fixture
+## Sample data
 
-Accounts Ari and Bo each have one session. Use a fake clock at 09:00 and synthetic inbox addresses under example.test. At 09:05 request a second link while exercising the fixture.
+Accounts: `ari@example.test` / `maple-signal-31`, `bo@example.test` / `quiet-anchor-44`, `cy@example.test` / `paper-comet-72`. The address `zed@example.test` has no account.
+
+At minute 0, sign Ari in twice (two clients) and Bo once. Name Ari's mail tokens A1, A2 and so on, and Bo's B1, B2.
 
 ## Build and check
 
-1. At 09:00 request recovery for Ari and an unknown account: responses match and the mail sink has only Ari's message.
-2. At 09:04 redeem Ari's link: password changes, Ari's session ends and Bo stays signed in.
-3. Redeem the used link again: it is rejected and the password stays unchanged.
-4. Issue the second link at 09:05 and try at 09:20: it has expired and changes nothing.
+1. At minute 0, request recovery for Ari and zed. Status and body match. The sink has one mail, with A1. The account store does not contain the text of A1.
+2. At minute 4, reset A1 with `short`: `400`. Then use `new-harbor-58`: `200`. Both Ari sessions get `401`; Bo's gets `200`. The old password gets `401`, the new one `200`. Reusing A1 gets `400`.
+3. At 5, request again (A2). At 20, A2 gets `400`. At 21, request (A3). At 22, request again: `202` but no new mail. At 23, A3 succeeds with `cedar-lantern-19`.
+4. At 60, request for Ari: A4 arrives because the minute-0 mail has left the window. Also request for Bo (B1), and again at 61 (B2). B1 gets `400`. Send two B2 resets together: one `200`, one `400`. Restart, set minute 74, and reset A4: `200`. The sink holds six mails; cy's password still works.
 
 ## Hints
 
-- Keep expiration and one-time consumption in the same trusted state update.
+- Mark a token used in the same all-or-nothing change that sets the password.
+- Look for differences between known and unknown addresses in status, body and headers.
 
 ## Extra challenge
 
-Add throttling for repeated recovery requests with a fake clock.
+Unknown addresses may answer faster. Measure both many times and reduce the difference.
