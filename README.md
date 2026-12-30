@@ -1,6 +1,6 @@
 # Project Paths
 
-330 project guides to help you learn by building. There is no solution code here. Each guide tells you what to build and how to check that it works. You write the code, in any language and with any tools you like.
+431 project guides to help you learn by building. There is no solution code here. Each guide tells you what to build and how to check that it works. You write the code, in any language and with any tools you like.
 
 ## Choose a category
 
@@ -9,16 +9,16 @@
 | [Frontend](frontend/README.md) | Web pages and apps that run in the browser | 60 |
 | [Backend](backend/README.md) | APIs, databases, and background jobs | 60 |
 | [Fullstack](fullstack/README.md) | Complete apps with a web page and a server | 60 |
-| [Mobile](mobile/README.md) | Phone apps with reminders, camera, location, and offline use | 10 |
-| [Games](games/README.md) | Small games, from card matching to online multiplayer | 10 |
-| [CLI & Automation](cli-automation/README.md) | Terminal tools that save you time | 10 |
-| [Data & SQL](data-sql/README.md) | Clean data, reports, and data pipelines | 10 |
-| [Machine Learning](machine-learning/README.md) | Models you train and test yourself | 10 |
+| [Mobile](mobile/README.md) | Phone apps with reminders, camera, location, and offline use | 21 |
+| [Games](games/README.md) | Small games, from card matching to online multiplayer | 21 |
+| [CLI & Automation](cli-automation/README.md) | Terminal tools that save you time | 21 |
+| [Data & SQL](data-sql/README.md) | Clean data, reports, and data pipelines | 22 |
+| [Machine Learning](machine-learning/README.md) | Models you train and test yourself | 22 |
 | [GenAI](genai/README.md) | Apps that use AI models | 60 |
-| [DevOps](devops/README.md) | Deploying, watching, and recovering apps | 10 |
-| [Security](security/README.md) | Finding and fixing weak spots in your own apps | 10 |
-| [Testing & Debugging](testing-debugging/README.md) | Finding bugs and proving they are fixed | 10 |
-| [System Internals](system-internals/README.md) | Your own small database, shell, server, and Git | 10 |
+| [DevOps](devops/README.md) | Deploying, watching, and recovering apps | 21 |
+| [Security](security/README.md) | Finding and fixing weak spots in your own apps | 21 |
+| [Testing & Debugging](testing-debugging/README.md) | Finding bugs and proving they are fixed | 21 |
+| [System Internals](system-internals/README.md) | Your own small database, shell, server, and Git | 21 |
 
 Open a category to see its projects, how long each one takes, and what to know before you start. Not sure which to pick? [Try a first project](PROJECT-IDEAS.md).
 
@@ -30,4 +30,4 @@ Open a category to see its projects, how long each one takes, and what to know b
 4. Stuck? Read the hints.
 5. Finished? Try the extra challenge.
 
-In each category, 01 is the easiest project. Higher numbers are roughly harder and take longer.
+In each category, 01 is a good starting point. Use the category page's time estimates and each guide's prerequisites to choose what to build next.
