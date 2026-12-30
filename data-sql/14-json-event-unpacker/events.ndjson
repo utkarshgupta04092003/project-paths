@@ -1,0 +1,3 @@
+{"event_id":"O1","items":[{"sku":"P2","quantity":2},{"sku":"P1","quantity":1}]}
+{"event_id":"O2","items":[]}
+{"event_id":"O3","items":[{"sku":"P3","quantity":0},{"sku":"P2","quantity":3}]}

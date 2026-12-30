@@ -1,0 +1,15 @@
+session,position,event
+A,1,view
+A,2,cart
+A,3,buy
+B,1,buy
+B,2,view
+B,3,cart
+C,1,view
+C,2,buy
+D,1,cart
+D,2,view
+D,3,cart
+D,4,buy
+E,1,view
+E,2,view

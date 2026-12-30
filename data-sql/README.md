@@ -22,9 +22,23 @@ Install a SQL database, a tool for running queries against it, a text editor, an
 | [08. Daily Data Pipeline](08-daily-data-pipeline/) | Safe reruns, late and broken files | 16–22 hours |
 | [09. Sales Data Warehouse](09-sales-data-warehouse/) | Star schema, history, returns | 20–28 hours |
 | [10. Data Quality Monitor](10-data-quality-monitor/) | Rules, blocking, alerts | 28–40 hours |
+| [11. Survey Pivot Report](11-survey-pivot-report/) | conditional aggregation | 5–8 hours |
+| [12. Family Tree Queries](12-family-tree-queries/) | recursive queries and cycle handling | 7–11 hours |
+| [13. Hotel Gap Finder](13-hotel-gap-finder/) | calendar joins and gaps and islands | 8–12 hours |
+| [14. JSON Event Unpacker](14-json-event-unpacker/) | semi-structured SQL | 8–12 hours |
+| [15. Website Session Builder](15-website-session-builder/) | event sessionization | 9–13 hours |
+| [16. Enrollment Sheet Normalizer](16-enrollment-sheet-normalizer/) | normal forms and import provenance | 9–13 hours |
+| [17. Checkout Funnel Report](17-checkout-funnel-report/) | ordered funnel analysis | 10–14 hours |
+| [18. Stock Cost by Receipt Age](18-stock-cost-by-receipt-age/) | FIFO costing | 12–17 hours |
+| [19. Price Change Audit](19-price-change-audit/) | transactional triggers | 12–17 hours |
+| [20. Experiment Assignment Report](20-experiment-assignment-report/) | experiment analysis and integrity | 12–17 hours |
+| [21. Transaction Isolation Lab](21-transaction-isolation-lab/) | concurrent SQL writes and retries | 15–20 hours |
+| [22. Columnar Analytics Lab](22-columnar-analytics-lab/) | partitions and columnar query plans | 16–22 hours |
 
 ## Suggested order
 
 Start with 01, then go in order, since later projects reuse earlier skills. If time is short, do 01, 03, and 08 for table design and safe loading, or 01, 05, and 07 for querying.
+
+Projects 11 onward cover additional skills. Pick them by the guide's prerequisites and time estimate.
 
 [See all categories](../README.md)

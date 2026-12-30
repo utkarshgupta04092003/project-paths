@@ -1,0 +1,7 @@
+sequence,sku,type,quantity,unit_cost_cents
+1,A,receipt,3,200
+2,A,receipt,4,250
+3,A,sale,5,
+4,A,sale,3,
+5,A,receipt,1,300
+6,A,sale,2,
