@@ -1,10 +1,27 @@
-# Learn by Building
+# Project Paths
 
-Choose a project and build it in any programming language. Use the tools you know or try something new.
+240 project guides to help you learn by building. There is no solution code here. Each guide tells you what to build and how to check that it works. You write the code, in any language and with any tools you like.
 
-Start with any section. The numbers show the suggested order, from easier to harder. Each build guide has steps, sample inputs, and checks. Read the hints if you get stuck. Try the extra challenge after you finish.
+## Choose a path
 
-[Browse all 240 build guides](PROJECT-IDEAS.md). The first five projects in each section are listed below.
+| Path | What you’ll build | Guides |
+| :--- | ---: | ---: |
+| [Frontend](PROJECT-IDEAS.md#frontend) | Web pages and apps that run in the browser | 60 |
+| [Backend](PROJECT-IDEAS.md#backend) | APIs, databases, and background jobs | 60 |
+| [GenAI](PROJECT-IDEAS.md#genai) | Apps that use AI models | 60 |
+| [Fullstack](PROJECT-IDEAS.md#fullstack) | Complete apps with a web page and a server | 60 |
+
+In each path, projects run from 01 to 60, roughly from easier to harder. New to a path? Start at 01.
+
+## How to use a guide
+
+1. Pick a project and read the whole guide once.
+2. Build one step at a time in your own repo.
+3. Run the check for each step before you move on.
+4. Stuck? Read the hints.
+5. Finished? Try the extra challenge.
+
+The first five projects in each path are listed below. [See all 240 projects](PROJECT-IDEAS.md).
 
 ## Frontend
 
