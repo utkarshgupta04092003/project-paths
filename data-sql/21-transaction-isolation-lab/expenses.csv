@@ -1,3 +1,5 @@
-expense_id,amount
-A,50
-B,50
+expense_id,team,amount
+A,OPS,50
+B,OPS,50
+C,LAB,60
+D,LAB,40

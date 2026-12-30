@@ -1,3 +1,6 @@
-room
-A
-B
+room,type
+101,double
+102,double
+103,single
+104,family
+105,single
