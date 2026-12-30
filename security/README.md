@@ -22,9 +22,22 @@ Test only apps you own and run on your own computer. Use the made-up data and ha
 | [08. Secret Leak Scanner](08-secret-leak-scanner/) | Text rules, safe reports and commit checks | 12–18 hours |
 | [09. Login Abuse Detector](09-login-abuse-detector/) | Time windows, blocking and alerts | 16–22 hours |
 | [10. Threat Model and Repair Lab](10-threat-model-and-repair-lab/) | Risk analysis and repairing a whole app | 28–40 hours |
+| [11. Role Policy Matrix](11-role-policy-matrix/) | least privilege and policy linting | 6–9 hours |
+| [12. Protecting Sensitive Log Fields](12-protecting-sensitive-log-fields/) | structured log redaction | 7–10 hours |
+| [13. Private Data Retention Job](13-private-data-retention-job/) | data minimization and retention | 8–11 hours |
+| [14. Secure Config Review Gate](14-secure-config-review-gate/) | production configuration policy | 8–12 hours |
+| [15. Consent Receipt Store](15-consent-receipt-store/) | purpose limitation and revocation | 9–13 hours |
+| [16. Account Recovery Workflow](16-account-recovery-workflow/) | recovery lifecycle and session revocation | 10–14 hours |
+| [17. Encrypted Local Notes](17-encrypted-local-notes/) | established authenticated encryption integration | 11–15 hours |
+| [18. Scoped Service Credentials](18-scoped-service-credentials/) | API credential issuance and rotation | 11–15 hours |
+| [19. Dependency Trust Report](19-dependency-trust-report/) | SBOM inventory and provenance policy | 12–17 hours |
+| [20. Delegated Calendar Access](20-delegated-calendar-access/) | scoped OIDC integration | 14–19 hours |
+| [21. Security Incident Evidence Log](21-security-incident-evidence-log/) | defensive audit trail and incident triage | 14–19 hours |
 
 ## Suggested order
 
 Start with 01 and 02, then follow the numbers. If you are short of time, choose 01, 03 and 05. Save 10 until you have finished several others.
+
+Projects 11 onward cover additional skills. Pick them by the guide's prerequisites and time estimate.
 
 [See all categories](../README.md)
