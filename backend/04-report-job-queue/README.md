@@ -2,6 +2,8 @@
 
 Build an API that creates sales reports in the background. A client can submit work, get a job ID right away, and check for the result later.
 
+**Time:** about 8–12 hours
+
 Before you start, you should know how to build an API and save records in persistent storage.
 
 ## What to build

@@ -2,6 +2,8 @@
 
 Build a weekly calendar for someone to plan study sessions and activities on one device.
 
+**Time:** about 6–10 hours
+
 Before you start, you should know how to read form values and show a list that changes when the user makes an edit.
 
 ## What to build

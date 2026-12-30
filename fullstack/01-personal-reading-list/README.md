@@ -2,6 +2,8 @@
 
 Build a web app where a reader can keep track of books they plan to read and books they have finished.
 
+**Time:** about 6–8 hours
+
 Before you start, you should know how to make a web page, read input from a form, and send a request to a server.
 
 ## What to build

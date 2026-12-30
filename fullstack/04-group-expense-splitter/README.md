@@ -2,6 +2,8 @@
 
 Build an app that helps friends track shared expenses and see who owes money to the group.
 
+**Time:** about 10–14 hours
+
 Before you start, you should know how to build web forms, save related records, and test calculations.
 
 ## What to build

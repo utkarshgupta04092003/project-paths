@@ -2,6 +2,8 @@
 
 Build a tool that turns a short reading passage into a multiple-choice quiz. Students should see why an answer is correct after they respond.
 
+**Time:** about 5–8 hours
+
 Before you start, you should know how to ask a language model for a response with named fields and check that response.
 
 ## What to build

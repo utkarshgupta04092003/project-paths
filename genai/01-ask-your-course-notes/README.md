@@ -2,6 +2,8 @@
 
 Build a tool that answers a student's questions using their course notes. Show which notes support the answer so the student can check it.
 
+**Time:** about 3–5 hours
+
 Before you start, you should know basic programming and have access to a language model. You can use a model on your computer or one you access online.
 
 ## What to build

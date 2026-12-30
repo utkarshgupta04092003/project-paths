@@ -2,6 +2,8 @@
 
 Build a tool that turns messy meeting notes into a short list of tasks people agreed to do.
 
+**Time:** about 4–6 hours
+
 Before you start, you should know how to send text to a language model and read its response. Choose a local or hosted model.
 
 ## What to build

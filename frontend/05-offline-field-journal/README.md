@@ -2,6 +2,8 @@
 
 Build a web journal for someone taking notes on a walk where internet access can disappear. The journal stays on the device.
 
+**Time:** about 8–12 hours
+
 Before you start, you should know how to save data in the browser and use the browser's developer tools.
 
 ## What to build

@@ -2,6 +2,8 @@
 
 Build a help tool for a made-up library. It should find useful sections before asking a model to write an answer.
 
+**Time:** about 6–9 hours
+
 Before you start, you should know how to ask a model to answer from supplied text and check its sources.
 
 ## What to build

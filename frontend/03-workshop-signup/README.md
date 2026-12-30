@@ -2,6 +2,8 @@
 
 Build a three-step signup form for a school workshop. Use sample names and email addresses. The final step shows a confirmation on the page.
 
+**Time:** about 5–8 hours
+
 Before you start, you should know how to read values from a form and show a message when a value is wrong.
 
 ## What to build

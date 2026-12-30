@@ -2,6 +2,8 @@
 
 Build a chat tool that answers questions about free study rooms. The model asks your app for room data before it answers.
 
+**Time:** about 6–9 hours
+
 Before you start, you should know how to call a language model, check its output, and read records from a small data source.
 
 ## What to build

@@ -2,6 +2,8 @@
 
 Build an API that serves sample exchange rates. It should remember a rate for a short time so repeated requests skip the rate source. Use the sample rates for a learning exercise.
 
+**Time:** about 5–8 hours
+
 Before you start, you should know how to build a small API and read data from another service or a local test source.
 
 ## What to build

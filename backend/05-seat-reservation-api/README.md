@@ -2,6 +2,8 @@
 
 Build an API that reserves seats for a school event. Even if two people ask at the same time, only one can reserve a seat.
 
+**Time:** about 6–10 hours
+
 Before you start, you should know how to build a JSON API and save changes in a database.
 
 ## What to build

@@ -2,6 +2,8 @@
 
 Build an HTTP API that another app can use to add, view, change, and delete tasks. Keep tasks saved when the server restarts.
 
+**Time:** about 4–6 hours
+
 Before you start, you should know how to send an HTTP request and read basic JSON.
 
 ## What to build

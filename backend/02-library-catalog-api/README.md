@@ -2,6 +2,8 @@
 
 Build an API that lets a library app search and browse a catalog a few books at a time.
 
+**Time:** about 4–6 hours
+
 Before you start, you should know how to return JSON from an HTTP API and read query values from a URL.
 
 ## What to build

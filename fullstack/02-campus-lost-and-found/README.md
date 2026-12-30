@@ -2,6 +2,8 @@
 
 Build a site where a campus help desk can post lost or found items and mark reports as resolved.
 
+**Time:** about 8–10 hours
+
 Before you start, you should know how to send data from a web form to a backend and save records on the server.
 
 ## What to build

@@ -2,6 +2,8 @@
 
 Build a page that shows how much someone spent and where their money went.
 
+**Time:** about 4–6 hours
+
 Before you start, you should know how to make and style a web page and respond when someone uses a control on it.
 
 ## What to build

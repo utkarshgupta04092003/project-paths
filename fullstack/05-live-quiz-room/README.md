@@ -2,6 +2,8 @@
 
 Build a quiz that a host runs from one browser while players answer from their own browsers.
 
+**Time:** about 14–18 hours
+
 Before you start, you should know how to build a web app with saved data and update a page from server responses.
 
 ## What to build

@@ -1,25 +1,46 @@
 # 09. Community Garden Plot Planner
 
-Before you start, you should know how to build a web form, send requests to a server, and save related records.
+Build a planner showing who has each garden plot and who is waiting. It helps a coordinator hand over plots fairly and keep a record.
+
+**Time:** about 18–24 hours
+
+Before you start, you should know how to save related records, show the same data in two views, and limit actions by user role.
 
 ## What to build
 
-Assign plots on a map and keep waitlist and handoff records.
+- Show plots on a simple map (a grid of boxes) and in a list. Both show **Empty**, **Offered**, or **Assigned**, with any member's name.
+- The coordinator can assign an Empty plot and release an Assigned one. A member can hold only one plot or offer.
+- A member with neither can join the waitlist once. The coordinator sees the joining order, and members see their position. Assigning a member a plot removes them from it.
+- A released plot is offered to the first person waiting, who leaves the waitlist. With nobody waiting, it becomes Empty.
+- The offered member can accept or decline. Declining offers the plot to the next person, or makes it Empty.
+- Keep a history per plot of each assignment, release, offer, acceptance, and decline.
+- The server enforces these rules, even for simultaneous actions. Everything stays after a reload or restart.
 
-## Sample setup
+Use simple test accounts: Sam (coordinator), and Mira, Dev, Noor, and Lee (members).
 
-Draw four plots named A1, A2, B1, and B2. Put Noor first on the waitlist.
+## Sample plots
+
+| Plot | Map position | Starting status |
+| :--- | ---: | ---: |
+| A1 | Top left | Empty |
+| A2 | Top right | Empty |
+| B1 | Bottom left | Empty |
+| B2 | Bottom right | Empty |
 
 ## Build and check
 
-1. Assign A1 to Mira and show the same mark on the map and list.
-2. Release A1 and offer it to Noor. Record each step in the plot history.
-3. Try to assign an already filled B1 to two people. Keep one current assignment.
+Give each person their own browser session (a window with a separate sign-in).
+
+1. Sam assigns A1 to Mira and B1 to Dev. Map and list agree, with A2 and B2 Empty. Assigning B1 to Lee, or A2 to Mira, is rejected.
+2. Noor joins the waitlist, then Lee. Noor cannot join twice. Sam releases A1. It is Offered to Noor, and Lee is now first in line. Restart the server and check again.
+3. Noor declines and Lee accepts the new offer. A1 is Assigned to Lee and the waitlist is empty. A1's history is: assigned to Mira, released by Sam, offered to Noor, declined by Noor, offered to Lee, accepted by Lee.
+4. In two sessions as Sam, at the same moment, assign A2 to Noor in one and to Mira in the other. Exactly one succeeds. Then, from Lee's session, send a request straight to the server (skipping the page) to release B1. It is rejected, and Dev still has B1.
 
 ## Hints
 
-- Use one plot record for both views.
+- Let the map and list read the same data.
+- Write down each allowed status change first.
 
 ## Extra challenge
 
-Let members record a request for a specific kind of plot.
+Let waiting members ask for a sunny or shady plot, and offer plots to the first match.

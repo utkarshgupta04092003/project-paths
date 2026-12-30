@@ -2,6 +2,8 @@
 
 Build a page that helps someone find a recipe using ingredients they already have.
 
+**Time:** about 4–6 hours
+
 Before you start, you should know how to show a list on a web page and respond when someone types or picks a filter.
 
 ## What to build

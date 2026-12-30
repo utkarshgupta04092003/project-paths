@@ -2,6 +2,8 @@
 
 Build a noticeboard where club members can read notices and editors can manage them.
 
+**Time:** about 10–14 hours
+
 Before you start, you should know how to build a form, save records on a server, and use your framework's sign-in features.
 
 ## What to build
