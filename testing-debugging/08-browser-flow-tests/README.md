@@ -10,7 +10,7 @@ Before you start, you should know basic HTML, page events, browser storage and t
 
 - Workshops: Pottery (3 seats), Origami (5) and Baking (0). Show seats left. At 0, show "Full" and disable booking.
 - A booking form with name, email and seats. A name needs a non-space character. Email needs exactly one `@` with text on both sides. Seats are digits, from 1 to the smaller of 2 and seats left.
-- A valid booking is stored after a 500 ms pretend save, shows `Booked: Origami x 2` (with its own values) and closes the form. Repeated presses make one booking.
+- A valid booking is stored after a 500 ms pretend save, shows `Booked: Origami x 2` (with its own values) and closes the form. Repeated presses make one booking. Tests can hold this save and release it on command, so a second press always lands while the first save is waiting.
 - A list of bookings, each with Cancel. Cancel removes only that booking and returns its seats.
 - Reload keeps bookings and seats.
 - Every action works with Tab and Enter. At 360 pixels wide there is no sideways scrolling.
@@ -60,7 +60,7 @@ Redraw the counts and list after every change.
 | Name is three spaces | `Name required` | booked |
 | Email is `@` | `Bad email` | booked |
 | Book 2 Pottery, then 2 more | `Bad seats` | -1 left |
-| Press Enter twice quickly, 1 Origami | 1 booking | 2 bookings |
+| Hold the save, press Enter twice, release, 1 Origami | 1 booking | 2 bookings |
 | Book 2 Origami, reload | 3 left | 5 left |
 | Book 2 Origami, cancel | 5 left | 4 left |
 | Book Origami for Ann, Ben; cancel Ann; book Cai; cancel Cai | Ben remains | list empty |
