@@ -1,33 +1,56 @@
 # 17. Ghost Lap Studio
 
-Make a lap challenge with an original track and a replay of the player's best lap.
+Build a small racing game where the player drives against a "ghost", a see-through replay of their best lap. It gives players a reason to find a faster line.
 
 **Time:** about 12–17 hours
 
-Before you start, you should know elapsed time, checkpoints and interpolation.
+Before you start, you should know grid movement, timed game loops, saving data and averaging two points.
 
 ## What to build
 
-- Require checkpoints in sequence.
-- Use recorded simulation time.
-- Replace best data only for a faster valid lap.
-- Interpolate ghost position between recorded samples.
+- One tick (fixed step) is 400 ms. The arrow key held or last pressed moves the car one cell; no key means wait. A wall blocks the car, but the tick still counts. R restarts the lap.
+- Entering mud (`M`) makes the car skip the next tick.
+- Enter checkpoints 1, 2 and 3 in that order, then `F`. Other entries do nothing. The lap time is the tick on which you finish.
+- A lap not finished by the end of tick 30 fails.
+- Medals: gold 20 ticks or less, silver 22 or less, bronze 30 or less.
+- Save a lap only if it is strictly faster than the best. At each checkpoint, show the difference from the best lap.
+- Record the position at tick 0, every even tick and the finish tick. The ghost moves in a straight line between these samples and stays on `F` after finishing.
+- Test mode reads one letter per tick: `U D L R`, or `.` to wait.
 
-## Sample fixture
+## Sample track
 
-Lap A has checkpoints 1,2,3 at 3,6,9 seconds and finishes at 12. Its ghost at times 2 and 4 is x=6 and x=10. Lap B finishes at 10 after order 1,3,2. Lap C finishes at 11 and passes 1,2,3.
+Cells are `(x,y)` from the top left. `S` is the start, `#` a wall.
+
+```text
+##########
+#S..1...M#
+#.#####..#
+#.######.#
+#F#...##.#
+#3..M..2.#
+##########
+```
+
+Test laps:
+
+```text
+A: RRRRRRR.DDDDLLLL.LLLU
+B: RRRRRRDRDDDLLLL.LLLU
+C: DDDDU followed by 25 waits
+```
 
 ## Build and check
 
-1. Accept lap A and save its 12-second best.
-2. Play back A at second 3 and compute x=8.
-3. Reject B and retain A as best.
-4. Accept C and make its 11-second data the active ghost, including after restart.
+1. Drive lap A. Checkpoints come at ticks 3, 13 and 20, and it finishes at 21 with silver. The car skips ticks 8 and 17. Save it.
+2. Play A's ghost: at tick 7 it is at `(7.5,1)`, at tick 9 at `(8,2)`, and at tick 13 at `(7,5)`.
+3. Drive lap B. Checkpoint differences are 0, -1 and -1. It finishes at 20 with gold and replaces A. Its ghost is at `(7.5,1.5)` at tick 7, `(7.25,1.25)` at time 6.5 ticks, and `(1.5,4.5)` at tick 19.
+4. Run C: it passes `F` and `3` early, finishes no lap and fails at tick 30. B stays. Restart the app: B and its ghost are still there. Delete the saved data, save A, then drive `.` followed by B. It takes 21 ticks, the same as A, so A stays.
 
 ## Hints
 
-- Store checkpoints and replay samples as different lists.
+- Store samples as a list of tick and position. Find the two around the current time.
+- Save the track's name with the lap, so a ghost never plays on the wrong track.
 
 ## Extra challenge
 
-Add ghost visibility settings without changing the recorded inputs.
+Add a second track with its own medals and saved ghost.
