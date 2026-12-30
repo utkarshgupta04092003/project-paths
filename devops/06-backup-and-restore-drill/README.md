@@ -8,7 +8,7 @@ Before you start, you should know how to store records and files, copy folders i
 
 ## What to build
 
-- The app keeps notes and attached files in a data folder you can set. `POST /notes` (`title`, `body`) returns 201 with `id`: 1, 2, 3 and so on, never reused. An empty title gets 400. `PUT /notes/{id}/file` and `DELETE /notes/{id}` return 204. Deleting removes the file too. Unknown IDs get 404. `GET /notes` and `GET /notes/{id}/file` return 200.
+- The app keeps notes and attached files in a data folder you can set. `POST /notes` (`title`, `body`) returns 201 with `id`: 1, 2, 3 and so on. An ID is never reused within one data folder's history. A restore also restores the saved next ID, so an ID given out after that backup can appear again. An empty title gets 400. `PUT /notes/{id}/file` and `DELETE /notes/{id}` return 204. Deleting removes the file too. Unknown IDs get 404. `GET /notes` and `GET /notes/{id}/file` return 200.
 - `backup --time <stamp>` writes a plain folder outside the data folder, with a list of note count, files, sizes and checksums. It also saves the next ID.
 - During a backup, reads work but writes get 503.
 - Keep the newest 3 completed backups. Delete older ones only after a new one succeeds. A failed backup is never listed, and writes resume.
