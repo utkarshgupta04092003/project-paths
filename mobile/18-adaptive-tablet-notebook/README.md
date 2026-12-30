@@ -1,33 +1,51 @@
 # 18. Adaptive Tablet Notebook
 
-Build a two-pane notebook that still works one screen at a time on a phone.
+Build a notebook showing list and editor side by side on wide screens, and one at a time on narrow ones. It helps someone who moves between phone, tablet and split screen without losing their place.
 
-**Time:** about 11–16 hours
+**Time:** about 12–16 hours
 
-Before you start, you should know navigation and responsive layout.
+Before you start, you should know how to move between screens, build flexible layouts and save data.
 
 ## What to build
 
-- Use a stack below 700 logical pixels and two panes at or above 700.
-- Preserve selected item on resize.
-- Keep an unsaved draft attached to its item.
-- Provide an empty selection state.
+- Width under 700 logical units (size that ignores pixel density) shows one screen. From 700, show two panes. With nothing selected, the right pane says **Select a note**.
+- Resizing and rotating keep the selection, search text and drafts.
+- Typing creates a **draft** for that note. It shows **Unsaved** in the list until **Save** or **Discard**. A draft equal to the saved text is not unsaved.
+- Sort by last saved date, newest first, then title A–Z. Drafts do not move notes.
+- Search title and saved text, ignoring case. The open note stays open even when filtered out.
+- Delete asks first. In two panes, select the next visible note, else the previous, else none. In one-screen mode, return to the list with none selected. One-screen Back also clears the selection.
+- Drafts and selection survive restart.
+- A test setting can force the layout width and today's date.
 
-## Sample fixture
+## Sample notes (year 2027)
 
-Three note titles Oak, Ash and Pine. Test widths 390 and 820 and draft text draft oak.
+| Title | Saved | Text |
+| :--- | ---: | ---: |
+| Oak | 5 May | Water the oak tree |
+| Ash | 9 May | Ash wood shelf |
+| Pine | 9 May | Buy pine nuts |
+| Elm | 2 May | Call Elmer |
+| Fig | 7 May | Fig jam recipe |
+| Yew | 1 May | Trim the yew hedge |
+| Lime | 9 May | Lime juice, two |
+| Teak | 4 May | Oil the teak table |
+| Birch | 8 May | birch syrup notes |
+| Cork | 3 May | Cork board for desk |
 
 ## Build and check
 
-1. At 390 choose Oak and see its detail as a separate screen.
-2. Enter draft oak, resize to 820 and see Oak selected with the draft intact.
-3. Choose Pine and verify its text does not include Oak's draft. Return to Oak: the draft remains.
-4. Resize to 390 and use back: the note list is visible and the draft remains when opening Oak again.
+1. At 390 the order is Ash, Lime, Pine, Birch, Fig, Oak, Teak, Cork, Elm, Yew. Open Oak, add ` daily`, press Back. Oak is Unsaved, in the same place.
+2. At 700 the right pane says Select a note. Select Oak: the draft is there. At 699 only Oak's editor shows. At 820 both show. Select Ash: it has no draft.
+3. Set 10 May, save Oak: it moves to the top. Type in Elm, then erase it: no Unsaved mark. Search `tr`: Oak, Yew. Select Yew, then search `fig`: the list shows Fig, the editor keeps Yew.
+4. Clear search. Select and delete Lime: Pine is selected. Delete Yew: Elm is selected. Search `tr`, delete Oak: none selected. Clear search: seven notes. Select Ash, add `!`, force-close and reopen: Ash and its draft are there. At 390 its editor shows; Back shows seven notes.
+
+Then, without the forced width, try a tablet emulator or simulator, and resize or rotate it.
 
 ## Hints
 
-- Keep editor state separate from layout-specific navigation.
+- Keep selection and drafts outside the layout. Both layouts read them.
+- Use the space your app actually has, not the device model.
 
 ## Extra challenge
 
-Add keyboard navigation when a hardware keyboard is connected.
+Add keyboard shortcuts for next note and Save.

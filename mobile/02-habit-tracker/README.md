@@ -31,7 +31,7 @@ Set the test date to 10 March 2027, then add these habits.
 1. Add the three habits with no days marked. The order is Read, Stretch, Walk. Try adding ` read ` and an empty name. Both are refused.
 2. Mark the sample days. The order is Read, Walk, Stretch. Current and best streaks are: Read 2 and 4, Walk 0 and 2, Stretch 1 and 3.
 3. Mark Read for 10 March. Its current streak is 3, and the order is Walk, Read, Stretch. Undo it, so the streak is 2 again. Mark Read for 5 March. Its best streak becomes 6 and its current streak stays 2. Undo that, so the best is 4.
-4. Force-close and reopen the app. All marks remain. Change the test date to 11 March. The order is Read, Stretch, Walk. Read shows 0 and 4, Stretch 1 and 3, and Walk 0 and 2. Rotate the phone and use the screen reader on one of Read's days.
+4. Force-close and reopen the app. All marks remain. Change the test date to 11 March. The order is Read, Stretch, Walk. Read shows 0 and 4, Stretch 1 and 3, and Walk 0 and 2. Rotate the phone and use the screen reader on one of Read's days. If your simulator has no working screen reader, check the labels with the platform's accessibility inspection tool instead.
 
 ## Hints
 

@@ -32,7 +32,7 @@ Make three images in any drawing tool, each with a large number: image 1 is 1200
 1. Add the entries. The order is Rainy walk, Desk plant, Market morning. Counts are 3 entries and 3 photos. Thumbnail sizes are 300 × 200, 200 × 300 and 300 × 225 for images 1, 2 and 3.
 2. Delete the original images, force-close and reopen. All photos still show. Searching `AN` gives Desk plant, then Market morning. `red` gives Rainy walk. `zebra` gives no results.
 3. Start a new entry titled `Test`. Deny camera access, then open the picker and cancel. The title remains. Rotate, force-close and reopen: the draft remains. Discard it.
-4. Change Market morning to 6 July 2026. The order is Market morning, Rainy walk, Desk plant. Delete Rainy walk. Counts are 2 and 2. Replace Desk plant's photo by taking a new one, after allowing the camera. The photo count stays 2. Turn on the screen reader and check one photo.
+4. Change Market morning to 6 July 2026. The order is Market morning, Rainy walk, Desk plant. Delete Rainy walk. Counts are 2 and 2. Replace Desk plant's photo by taking a new one, after allowing the camera. The photo count stays 2. Turn on the screen reader and check one photo. If your simulator has no working screen reader, check the labels with the platform's accessibility inspection tool instead.
 
 ## Hints
 

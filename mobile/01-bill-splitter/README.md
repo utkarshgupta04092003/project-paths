@@ -29,7 +29,7 @@ Before you start, you should know how to show text fields, buttons and a list in
 1. Enter bill A. The tip is 10.00 and the new total is 110.00. Asha pays 36.67, Ben 36.67 and Chitra 36.66. Remove Ben. Asha and Chitra now pay 55.00 each.
 2. Enter bill B. The tip is 12.82 and the new total is 98.27. The first three people pay 24.57 each and Dev pays 24.56. Then enter bill C. The tip is 0.53, the new total is 11.03, Asha pays 5.52 and Ben pays 5.51.
 3. Starting from bill C, try these one at a time, undoing each before the next: a total of `0`, a total of `12.345`, a tip of `31`, a third person named ` asha `, and removing Ben so only one person remains. Each shows a message and no amounts.
-4. Restore bill C. Rotate the phone, then force-close and reopen the app. The same amounts show. Turn on the largest text size and reach every amount by scrolling. Turn on the screen reader and listen to both rows.
+4. Restore bill C. Rotate the phone, then force-close and reopen the app. The same amounts show. Turn on the largest text size and reach every amount by scrolling. Turn on the screen reader and listen to both rows. If your simulator has no working screen reader, check the labels with the platform's accessibility inspection tool instead.
 
 ## Hints
 
