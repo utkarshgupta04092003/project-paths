@@ -31,3 +31,11 @@ Open a category to see its projects, how long each one takes, and what to know b
 5. Finished? Try the extra challenge.
 
 In each category, 01 is a good starting point. Use the category page's time estimates and each guide's prerequisites to choose what to build next.
+
+## License
+
+© 2026 Utkarsh Gupta. The guides are licensed under [CC BY 4.0](LICENSE). You may use, share, and change them, even commercially, as long as you give credit, link to the license, and say if you made changes. For example:
+
+> Based on [project-paths](https://github.com/utkarshgupta04092003/project-paths) by Utkarsh Gupta, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Code you write while building a project is yours.
