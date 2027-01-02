@@ -1,10 +1,10 @@
 # CLI & Automation
 
-Build tools you run from a terminal to manage files, process data, fetch records and repeat chores. These projects suit anyone who can write a basic program. After them, you can write safe, scriptable tools with clear output, exit codes and previews.
+Build tools you run from a terminal to manage files, process data, read file formats, fetch records and repeat chores. These projects suit anyone who can write a basic program. After them, you can write safe, scriptable tools with clear output, exit codes and previews.
 
 ## Before you start
 
-Know variables, loops, functions and lists. Be able to open a terminal and move between folders. Install a programming language that can read and write files and start other programs, a text editor, and a terminal. Windows, macOS and Linux all work. Practise only in sample folders you created. Project 15 also needs Git. Projects 19 and 21 use a small server that you write and run on your own computer. All projects work offline once your tools and libraries are installed.
+Know variables, loops, functions and lists. Be able to open a terminal and move between folders. Install a programming language that can read and write files and start other programs, a text editor, and a terminal. Windows, macOS and Linux all work. Practise only in sample folders you created. Project 15 also needs Git. Projects 19, 21 and 32 use a small server that you write and run on your own computer. Project 27 needs Bash or PowerShell, and project 30 uses the `tar` command that comes with your system. All projects work offline once your tools and libraries are installed.
 
 ## Projects
 
@@ -31,11 +31,22 @@ Know variables, loops, functions and lists. Be able to open a terminal and move 
 | [19. Resumable API Exporter](19-resumable-api-exporter/) | Pagination, checkpoints, retries | 13–18 hours |
 | [20. Cross-Platform CLI Release](20-cross-platform-cli-release/) | Packaging, upgrades, rollback, completion | 14–20 hours |
 | [21. Parallel Download Queue](21-parallel-download-queue/) | Limited concurrency, timeouts, complete files | 14–19 hours |
+| [22. Line Ending Converter](22-line-ending-converter/) | Exact bytes, safe rewriting | 4–6 hours |
+| [23. Terminal Table Printer](23-terminal-table-printer/) | Display width, alignment, wrapping | 6–9 hours |
+| [24. Image Header Reader](24-image-header-reader/) | Binary formats, damaged files | 8–11 hours |
+| [25. Subtitle Format Converter](25-subtitle-format-converter/) | Time formats, text conversion | 6–9 hours |
+| [26. Work Time Tracker](26-work-time-tracker/) | Time logs, state rules, reports | 7–10 hours |
+| [27. Shell Completion Generator](27-shell-completion-generator/) | Command specs, context-aware suggestions | 9–13 hours |
+| [28. Ignored File Explainer](28-ignored-file-explainer/) | Path patterns, rule order | 9–13 hours |
+| [29. License Notice Builder](29-license-notice-builder/) | Manifests, repeated texts, stable output | 6–9 hours |
+| [30. Portable Archive Packer](30-portable-archive-packer/) | Archive format, safe extraction | 10–14 hours |
+| [31. Text Patch Applier](31-text-patch-applier/) | Context matching, all-or-nothing writes | 10–15 hours |
+| [32. Page Change Watcher](32-page-change-watcher/) | Conditional requests, meaningful changes | 9–13 hours |
 
 ## Suggested order
 
 Start with 01, then go in order, since each adds a new skill. If short of time, build 01, 04 and 07: they cover arguments, searching and safe changes to files.
 
-Projects 11 to 21 can be taken in any order after 05; choose by what you want to practise. For data and text, try 11, 12, 14 and 18. For files and developer tools, try 13, 15, 16, 17 and 20. For networking, do 19 before 21.
+Projects 11 to 32 can be taken in any order after 05; choose by what you want to practise. For data and text, try 11, 12, 14, 18, 23, 25 and 26. For files and developer tools, try 13, 15, 16, 17, 20, 22, 27, 28, 29 and 31. For binary file formats, do 24 before 30. For networking, do 19 before 21 or 32.
 
 [See all categories](../README.md)
