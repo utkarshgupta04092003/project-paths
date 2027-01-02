@@ -1,10 +1,10 @@
 # System Internals
 
-Build small versions of the tools that programs depend on: caches, shells, servers, databases, virtual machines, and memory and file systems. These projects suit students who can already write small programs. Afterwards you can explain how these tools work, and test your own against exact bytes and traces.
+Build small versions of the tools that programs depend on: caches, shells, servers, databases, virtual machines, memory and file systems, linkers, text editors and renderers. These projects suit students who can already write small programs. Afterwards you can explain how these tools work, and test your own against exact bytes, traces and pictures.
 
 ## Before you start
 
-Know one programming language well enough to use functions, lists, maps, and files. Install its compiler or interpreter, a text editor, and a terminal. A tool that shows file bytes in hexadecimal (base 16) helps. Project 14 also needs threads or async tasks. Build each core yourself, without a library that does the main job. All projects work offline; projects about networks use your own computer or a simulation.
+Know one programming language well enough to use functions, lists, maps, and files. Install its compiler or interpreter, a text editor, and a terminal. A tool that shows file bytes in hexadecimal (base 16) helps. Project 14 also needs threads or async tasks. Projects 26 and 27 use simple coordinate geometry. Build each core yourself, without a library that does the main job. All projects work offline; projects about networks use your own computer or a simulation.
 
 ## Projects
 
@@ -31,6 +31,15 @@ Know one programming language well enough to use functions, lists, maps, and fil
 | [19. Reliable Datagram Simulator](19-reliable-datagram-simulator/) | Packets, timers, sliding window | 15–20 hours |
 | [20. Original Toy CPU Emulator](20-original-toy-cpu-emulator/) | Instruction decoding, flags, debugging | 14–20 hours |
 | [21. Embedded File Volume](21-embedded-file-volume/) | Block chains, directory layout, damage checks | 15–22 hours |
+| [22. Ring Buffer](22-ring-buffer/) | Circular storage, wraparound | 5–8 hours |
+| [23. Bloom Filter](23-bloom-filter/) | Probable membership, false alarms | 6–9 hours |
+| [24. Gap Buffer Text Editor Core](24-gap-buffer-text-editor-core/) | Editable text storage | 9–13 hours |
+| [25. CPU Cache Simulator](25-cpu-cache-simulator/) | Cache lines, sets, hit rates | 11–16 hours |
+| [26. Software Triangle Renderer](26-software-triangle-renderer/) | Filling pixels, edge rules | 10–15 hours |
+| [27. Glyph to Pixels](27-glyph-to-pixels/) | Outlines, holes, curves | 12–17 hours |
+| [28. Tiny Linker](28-tiny-linker/) | Symbols, relocation | 14–20 hours |
+| [29. B-Tree Index](29-b-tree-index/) | Splits, ordered scans | 16–22 hours |
+| [30. Copy on Write Memory](30-copy-on-write-memory/) | Shared pages, first write | 10–15 hours |
 
 ## Suggested order
 
@@ -42,5 +51,12 @@ Projects 11–21 can follow once you have done 01–03, in any order, using thes
 - Languages and processors: 12, 16, 20.
 - Memory: 15, 17.
 - Networks and concurrency: 13, 14, 19.
+
+Projects 22–30 also follow 01–03:
+
+- Data structures: 22, 23, 24, then 29.
+- Memory and processors: 25, 30.
+- Drawing: 26, then 27.
+- Building programs: 28, ideally after 16.
 
 [See all categories](../README.md)
