@@ -1,0 +1,8 @@
+member_id,name,team,active
+M1,Arun,Red,yes
+M2,Asha,Red,yes
+M3,Bea,Blue,yes
+M4,Bo,Blue,yes
+M5,Cy,Green,yes
+M6,Dee,Green,no
+M7,Eve,,yes

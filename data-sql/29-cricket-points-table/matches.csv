@@ -1,0 +1,13 @@
+match,team1,runs1,overs1,allout1,team2,runs2,overs2,allout2,status
+M1,Ants,150,20,no,Bulls,140,20,no,
+M2,Ants,160,20,no,Cubs,150,20,no,
+M3,Ants,130,20,no,Drakes,120,20,no,
+M4,Ants,100,16.2,yes,Eels,102,15,no,
+M5,Cubs,120,20,no,Bulls,121,12,no,
+M6,Bulls,181,20,no,Drakes,120,20,no,
+M7,Bulls,170,20,no,Eels,130,18,yes,
+M8,Cubs,140,20,no,Drakes,140,20,no,
+M9,Eels,110,20,no,Cubs,111,18.3,no,
+M10,Drakes,135,20,no,Eels,110,20,no,
+M11,Drakes,,,,Eels,,,,no result
+M12,Ants,150,19.7,no,Eels,90,20,no,

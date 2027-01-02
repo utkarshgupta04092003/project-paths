@@ -1,0 +1,13 @@
+member_id,skill,level,valid_until
+M1,SQL,3,
+M2,Python,2,2027-05-01
+M2,SQL,1,
+M3,SQL,3,
+M3,SQL,3,
+M4,SQL,2,
+M4,Python,3,2027-04-30
+M5,Python,3,
+M5,Design,2,
+M6,SQL,3,
+M7,SQL,3,
+M7,Python,3,

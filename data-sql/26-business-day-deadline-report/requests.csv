@@ -1,0 +1,18 @@
+request_id,office,type,received,closed
+R01,North,standard,2027-03-01 09:00,2027-03-04
+R02,North,standard,2027-03-05 17:00,2027-03-12
+R03,North,standard,2027-03-05 17:01,2027-03-12
+R04,South,standard,2027-03-05 17:01,2027-03-12
+R05,North,quick,2027-03-06 10:00,2027-03-10
+R06,South,quick,2027-03-12 16:59,2027-03-16
+R07,North,long,2027-03-01 08:00,
+R08,South,long,2027-03-01 08:00,
+R09,North,standard,2027-03-19 12:00,2027-03-29
+R10,South,standard,2027-03-19 12:00,2027-03-29
+R11,North,quick,2027-03-22 09:00,
+R12,North,standard,2027-03-25 10:00,
+R13,South,quick,2027-03-30 17:30,
+R14,South,standard,2027-03-20 09:00,2027-03-26
+R15,North,long,2027-03-16 18:00,
+R16,West,quick,2027-03-02 09:00,
+R17,South,quick,2027-03-10 09:00,2027-03-09
