@@ -1,6 +1,6 @@
 # Project Paths
 
-431 project guides to help you learn by building. There is no solution code here. Each guide tells you what to build and how to check that it works. You write the code, in any language and with any tools you like.
+588 project guides to help you learn by building. There is no solution code here. Each guide tells you what to build and how to check that it works. You write the code, in any language and with any tools you like. Only Browser Extensions needs JavaScript, because browsers require it.
 
 ## Choose a category
 
@@ -9,16 +9,19 @@
 | [Frontend](frontend/README.md) | Web pages and apps that run in the browser | 60 |
 | [Backend](backend/README.md) | APIs, databases, and background jobs | 60 |
 | [Fullstack](fullstack/README.md) | Complete apps with a web page and a server | 60 |
-| [Mobile](mobile/README.md) | Phone apps with reminders, camera, location, and offline use | 21 |
-| [Games](games/README.md) | Small games, from card matching to online multiplayer | 21 |
-| [CLI & Automation](cli-automation/README.md) | Terminal tools that save you time | 21 |
-| [Data & SQL](data-sql/README.md) | Clean data, reports, and data pipelines | 22 |
-| [Machine Learning](machine-learning/README.md) | Models you train and test yourself | 22 |
+| [Browser Extensions](browser-extensions/README.md) | Small add-ons for your own browser | 21 |
+| [Mobile](mobile/README.md) | Phone apps with reminders, camera, location, and offline use | 32 |
+| [Games](games/README.md) | Small games, from card matching to online multiplayer | 35 |
+| [CLI & Automation](cli-automation/README.md) | Terminal tools that save you time | 32 |
+| [Data & SQL](data-sql/README.md) | Clean data, reports, and data pipelines | 32 |
+| [Machine Learning](machine-learning/README.md) | Models you train and test yourself | 33 |
 | [GenAI](genai/README.md) | Apps that use AI models | 60 |
-| [DevOps](devops/README.md) | Deploying, watching, and recovering apps | 21 |
-| [Security](security/README.md) | Finding and fixing weak spots in your own apps | 21 |
-| [Testing & Debugging](testing-debugging/README.md) | Finding bugs and proving they are fixed | 21 |
-| [System Internals](system-internals/README.md) | Your own small database, shell, server, and Git | 21 |
+| [Algorithms & Data Structures](algorithms/README.md) | Useful tools built on classic algorithms | 21 |
+| [DevOps](devops/README.md) | Deploying, watching, and recovering apps | 29 |
+| [Security](security/README.md) | Finding and fixing weak spots in your own apps | 30 |
+| [Testing & Debugging](testing-debugging/README.md) | Finding bugs and proving they are fixed | 31 |
+| [System Internals](system-internals/README.md) | Your own small database, shell, server, and Git | 30 |
+| [Networking](networking/README.md) | Programs that talk to each other, down to the bytes | 22 |
 
 Open a category to see its projects, how long each one takes, and what to know before you start. Not sure which to pick? [Try a first project](PROJECT-IDEAS.md).
 
