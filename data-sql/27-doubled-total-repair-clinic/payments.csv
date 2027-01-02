@@ -1,0 +1,13 @@
+ref,order_id,kind,status,cents
+P01,O1,pay,ok,500
+P02,O1,pay,ok,300
+P03,O1,pay,ok,200
+P04,O2,pay,ok,250
+P05,O2,pay,ok,250
+P06,O3,pay,failed,600
+P07,O3,pay,ok,600
+P07,O3,pay,ok,600
+P08,O3,refund,ok,100
+P09,O5,pay,ok,1000
+P10,O6,pay,ok,300
+P11,O9,pay,ok,400

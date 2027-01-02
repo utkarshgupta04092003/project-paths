@@ -1,12 +1,12 @@
 # Data & SQL
 
-These projects turn raw rows into answers you can trust: clean them, store them, query them, and watch them. They suit anyone who can write a little code and wants to work with data. After them you can design tables, write reporting queries, and build loads that survive bad input.
+These projects turn raw rows into answers you can trust: clean them, store them, query them, and watch them. They suit anyone who can write a little code and wants to work with data. After them you can design tables, write reporting queries, build loads that survive bad input, and protect history and private rows.
 
 ## Before you start
 
 Know how to run a program, read and write text files, and use a terminal. SQL basics help, and the first project is a good place to practise them.
 
-Install a SQL database, a tool for running queries against it, a text editor, and any programming language. Project 10 also needs a simple web page. Project 21 needs PostgreSQL with several connections open at once, and project 22 needs a free tool that reads and writes Parquet files, such as DuckDB or PyArrow.
+Install a SQL database, a tool for running queries against it, a text editor, and any programming language. Project 10 also needs a simple web page. Project 21 needs PostgreSQL with several connections open at once, project 22 needs a free tool that reads and writes Parquet files, such as DuckDB or PyArrow, and project 32 needs a database with row-level security, such as PostgreSQL.
 
 ## Projects
 
@@ -34,11 +34,23 @@ Install a SQL database, a tool for running queries against it, a text editor, an
 | [20. Experiment Assignment Report](20-experiment-assignment-report/) | A/B test rules and rates | 10–15 hours |
 | [21. Transaction Isolation Lab](21-transaction-isolation-lab/) | Isolation levels, locks, retries | 12–18 hours |
 | [22. Columnar Analytics Lab](22-columnar-analytics-lab/) | Parquet files, partitions, skipping data | 10–16 hours |
+| [23. Missing Submission Finder](23-missing-submission-finder/) | Anti-joins, blanks, repeats | 6–9 hours |
+| [24. Name Sorting and Matching Lab](24-name-sorting-and-matching-lab/) | Collation, accents, grouping | 7–10 hours |
+| [25. Wait-Time Percentile Report](25-wait-time-percentile-report/) | Percentiles, empty groups | 6–9 hours |
+| [26. Business Day Deadline Report](26-business-day-deadline-report/) | Calendar tables, holidays | 9–13 hours |
+| [27. Doubled Total Repair Clinic](27-doubled-total-repair-clinic/) | Join cardinality, totals before joins | 6–9 hours |
+| [28. Skills Match Report](28-skills-match-report/) | Relational division | 8–11 hours |
+| [29. Cricket Points Table](29-cricket-points-table/) | Multi-stage ranking, tie rules | 10–14 hours |
+| [30. Fair Group Sample](30-fair-group-sample/) | Repeatable sampling per group | 7–10 hours |
+| [31. Price History as Known Then](31-price-history-as-known-then/) | Two timelines, corrections | 12–17 hours |
+| [32. Tenant Row Rules](32-tenant-row-rules/) | Row-level access inside the database | 14–20 hours |
 
 ## Suggested order
 
 Start with 01, then go in order, since later projects reuse earlier skills. If time is short, do 01, 03, and 08 for table design and safe loading, or 01, 05, and 07 for querying.
 
 Projects 11 to 22 each add one more skill and can be picked on their own. For query practice, try 11, 12, 13, 15 and 17. For data modelling and loading, try 14, 16 and 18. For databases used by real applications, do 19 and then 21. For analysis and file layout, try 20 and 22.
+
+Projects 23 to 32 can also be picked on their own. For more query practice, do 23, 25, 26, 28 and 29. For trusting a report, try 24, 27 and 30. For databases behind real applications, do 31 and then 32.
 
 [See all categories](../README.md)

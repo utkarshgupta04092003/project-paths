@@ -1,0 +1,9 @@
+user,tenant,role
+ana,A,member
+ben,A,member
+amy,A,manager
+cara,B,member
+dan,B,manager
+eve,C,member
+sam,A,member
+sam,B,manager
